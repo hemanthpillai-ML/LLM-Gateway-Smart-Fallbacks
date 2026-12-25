@@ -22,17 +22,20 @@ when the primary provider fails.
 
 ## Architecture
 
-Client
-  |
-  v
-FastAPI Gateway
-  |
-  v
-Fallback Service
-  |
-  +---- OpenAI Provider
-  |
-  +---- Gemini Provider
+
+```mermaid
+flowchart TD
+    A["Client"] --> B["FastAPI Gateway"]
+    B --> C["Fallback Service"]
+
+    C --> D["OpenAI Provider"]
+    D -->|Success| E["Return Response"]
+    D -->|Failure| F["Gemini Provider"]
+
+    F -->|Success| E
+    F -->|Failure| G["Error Response"]
+```
+
 
 ## Technology Stack
 
