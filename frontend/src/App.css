@@ -1,0 +1,212 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #202938;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #172033;
+  color: white;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  font-size: 21px;
+  margin-bottom: 35px;
+}
+
+.new-chat {
+  padding: 13px;
+  border: 1px solid #64748b;
+  border-radius: 9px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sidebar-info {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-info p {
+  color: #94a3b8;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.sidebar-info span,
+.sidebar-footer {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 100vh;
+}
+
+.topbar {
+  height: 75px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 35px;
+}
+
+.topbar h3 {
+  font-size: 18px;
+}
+
+.status {
+  color: #16a34a;
+  font-size: 13px;
+}
+
+.chat-content {
+  flex: 1;
+  padding: 40px 20px;
+  overflow-y: auto;
+}
+
+.welcome {
+  text-align: center;
+  margin: 110px auto 0;
+}
+
+.welcome-icon {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.welcome h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.welcome p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.messages {
+  max-width: 800px;
+  margin: auto;
+}
+
+.message {
+  padding: 17px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  max-width: 75%;
+  line-height: 1.6;
+}
+
+.message p {
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.message.user {
+  background: #dbeafe;
+  margin-left: auto;
+}
+
+.message.assistant {
+  background: white;
+  border: 1px solid #e5e7eb;
+}
+
+.input-area {
+  display: flex;
+  gap: 12px;
+  max-width: 850px;
+  width: calc(100% - 40px);
+  margin: 0 auto 12px;
+  padding: 12px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+}
+
+.input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.input-area button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 23px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #1d4ed8;
+}
+
+.footer-note {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0 10px 20px;
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    width: 150px;
+    padding: 18px 12px;
+  }
+
+  .sidebar h2 {
+    font-size: 16px;
+  }
+
+  .topbar {
+    padding: 0 15px;
+  }
+
+  .topbar h3 {
+    font-size: 14px;
+  }
+
+  .welcome h1 {
+    font-size: 24px;
+  }
+}
